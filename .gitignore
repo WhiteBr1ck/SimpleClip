@@ -47,7 +47,9 @@ settings.json
 *.wmv
 *.webm
 *.png
+!assets/*.png
 *.jpg
+!assets/*.jpg
 *.jpeg
 
 # Temporary files
