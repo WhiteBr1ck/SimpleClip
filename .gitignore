@@ -1,0 +1,93 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+*.log
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.code-workspace
+
+# Project specific
+settings.json
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.flv
+*.wmv
+*.webm
+*.png
+*.jpg
+*.jpeg
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Test output
+test_output/
+output/
+
+# Debug files (root directory only)
+/debug*.py
+/test_*.py
+/check_*.py
+/inspect_*.py
+/print_*.py
+/list_*.py
+
+# Build artifacts
+*.spec
+build/
+dist/
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Binaries
+ffmpeg.exe
+ffprobe.exe
+*.exe
+*.dll
+
+# Private/Local files (User requested exclusion)
+tests/
+build.py
+RELEASE_GUIDE.md
+CHANGELOG.md
+DEVELOPMENT.md
+
